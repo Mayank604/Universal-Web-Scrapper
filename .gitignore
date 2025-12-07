@@ -1,0 +1,37 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+
+# Playwright browser cache
+playwright/.cache/
+ms-playwright/
+
+# Node / frontend (if any future changes)
+node_modules/
+
+# OS/macOS files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Python build/output
+dist/
+build/
+
+# Editor specific
+.vscode/
+.idea/
+
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
